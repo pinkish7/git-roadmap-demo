@@ -1,4 +1,4 @@
 Please read instructions carefully !!
 i am on develop branch
-i am on feature branch
+ feature branch changes are merged with develop branch
 
