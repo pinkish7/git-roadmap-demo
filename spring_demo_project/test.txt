@@ -1,3 +1,6 @@
 Hi I want to test reset command .
 Is it working or not ?
 I am learning to it
+
+I am doing wrong .I want to make it correct 
+Sun is rising in the sky and my heart is flying . 
