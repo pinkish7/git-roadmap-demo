@@ -1,0 +1,3 @@
+Hi I want to test reset command .
+Is it working or not ?
+I am learning to it
